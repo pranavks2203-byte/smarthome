@@ -9,6 +9,7 @@ public class WardrobeZone : MonoBehaviour
         {
             item.currentStatus = "Closet";
             Debug.Log($"👔 [WARDROBE EVENT]: Stored {item.garmentName}. Status -> CLOSET");
+            StatusToast.Show($"👔 [WARDROBE EVENT]: Stored {item.garmentName}. Status -> CLOSET");
         }
     }
 
@@ -19,6 +20,7 @@ public class WardrobeZone : MonoBehaviour
         {
             item.currentStatus = "Wearing";
             Debug.Log($"👕 [WARDROBE EVENT]: Removed {item.garmentName}. Status -> WEARING");
+            StatusToast.Show($"👕 [WARDROBE EVENT]: Removed {item.garmentName}. Status -> WEARING");
         }
     }
 }

@@ -36,12 +36,14 @@ public class DigitalTwinManager : MonoBehaviour
         if (hasWhites && hasDarksOrReds)
         {
             Debug.LogWarning("⚠️ [WASHING MACHINE WARNING]: Mixing White/Light clothes with Dark/Red clothes!");
+            StatusToast.Show("⚠️ [WASHING MACHINE WARNING]: Mixing White/Light clothes with Dark/Red clothes!");
         }
 
         // Material check warning
         if (hasDelicates && hasHeavy)
         {
             Debug.LogWarning("⚠️ [WASHING MACHINE WARNING]: Mixing Delicate fabrics (Silk/Wool) with Heavy fabrics (Denim)!");
+            StatusToast.Show("⚠️ [WASHING MACHINE WARNING]: Mixing Delicate fabrics (Silk/Wool) with Heavy fabrics (Denim)!");
         }
     }
 }

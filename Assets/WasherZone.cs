@@ -15,6 +15,7 @@ public class WasherZone : MonoBehaviour
             {
                 itemsInWasher.Add(item);
                 Debug.Log($"🫧 [WASHER EVENT]: Loaded {item.garmentName} into the washing machine.");
+                StatusToast.Show($"🫧 [WASHER EVENT]: Loaded {item.garmentName} into the washing machine.");
             }
 
             // Run safety evaluation
@@ -29,6 +30,7 @@ public class WasherZone : MonoBehaviour
         {
             itemsInWasher.Remove(item);
             Debug.Log($"🫧 [WASHER EVENT]: Unloaded {item.garmentName} from washing machine.");
+            StatusToast.Show($"🫧 [WASHER EVENT]: Unloaded {item.garmentName} from washing machine.");
         }
     }
 }

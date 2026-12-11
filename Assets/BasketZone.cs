@@ -11,6 +11,7 @@ public class BasketZone : MonoBehaviour
             {
                 item.currentStatus = "Basket";
                 Debug.Log($"🧺 [BASKET EVENT]: Placed {item.garmentName} into the basket.");
+                StatusToast.Show($"🧺 [BASKET EVENT]: Placed {item.garmentName} into the basket.");
             }
         }
     }
