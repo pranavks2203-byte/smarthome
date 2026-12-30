@@ -136,3 +136,9 @@ crashlytics-build.properties
 
 # Auto-generated cache in Assets folder
 /[Aa]ssets/[Ss]ceneDependencyCache*
+
+# Cloth3D garment tool is its own Git repo
+Tools/GarmentPipeline/
+
+# Check pictures of the garment tool
+Assets/Garments/Debug~/

@@ -1,0 +1,40 @@
+{
+  "id": "SH_002",
+  "name": "Light denim shorts",
+  "category": "shorts",
+  "template": "tpl4r",
+  "size": "M",
+  "texture": "SH_002_albedo.png",
+  "thumbnail": "SH_002_thumb.png",
+  "colours": [
+    "#97aab9",
+    "#61798c"
+  ],
+  "color": "Light",
+  "material": "Denim",
+  "washTemp": 40,
+  "source_photos": [
+    "SH_002_front.png",
+    "SH_002_back.png"
+  ],
+  "pipeline": {
+    "front": {
+      "cutout": "plain",
+      "photo_px": [
+        1200,
+        1200
+      ],
+      "mapping": "bottoms"
+    },
+    "back": {
+      "cutout": "plain",
+      "photo_px": [
+        1200,
+        1200
+      ],
+      "mapping": "bottoms"
+    }
+  },
+  "created": "2026-12-27 23:44:56",
+  "seconds": 2.1
+}

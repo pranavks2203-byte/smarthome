@@ -1,0 +1,56 @@
+{
+  "id": "TS_001",
+  "name": "Striped tee (navy/white)",
+  "category": "tshirt",
+  "template": "tshirt",
+  "size": "M",
+  "texture": "TS_001_albedo.png",
+  "thumbnail": "TS_001_thumb.png",
+  "colours": [
+    "#9696ad",
+    "#3b3b62"
+  ],
+  "color": "Light",
+  "material": "Cotton",
+  "washTemp": 40,
+  "source_photos": [
+    "TS_001_front.png",
+    "TS_001_back.png"
+  ],
+  "pipeline": {
+    "front": {
+      "cutout": "plain",
+      "photo_px": [
+        1667,
+        2400
+      ],
+      "mapping": "pieces",
+      "background_pockets": "skipped: the fabric contains the background colour",
+      "distortion": {
+        "body": 0.39,
+        "sleeve_left": 0.47,
+        "sleeve_right": 0.52
+      },
+      "neckline": {
+        "method": "proportion-guess (rib not found - check this garment)"
+      }
+    },
+    "back": {
+      "cutout": "plain",
+      "photo_px": [
+        1667,
+        2400
+      ],
+      "mapping": "pieces",
+      "background_pockets": "skipped: the fabric contains the background colour",
+      "distortion": {
+        "body": 0.31,
+        "sleeve_left": 0.56,
+        "sleeve_right": 0.54
+      }
+    },
+    "collar_colour": "#3a3b66"
+  },
+  "created": "2026-12-30 08:17:13",
+  "seconds": 5.4
+}

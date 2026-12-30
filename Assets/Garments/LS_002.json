@@ -1,0 +1,56 @@
+{
+  "id": "LS_002",
+  "name": "Black long-sleeve tee (logo)",
+  "category": "tshirt",
+  "template": "longsleeve",
+  "size": "M",
+  "texture": "LS_002_albedo.png",
+  "thumbnail": "LS_002_thumb.png",
+  "colours": [
+    "#1f1f1f",
+    "#292929"
+  ],
+  "color": "Dark",
+  "material": "Cotton",
+  "washTemp": 30,
+  "source_photos": [
+    "LS_002_front.png",
+    "LS_002_back.png"
+  ],
+  "pipeline": {
+    "front": {
+      "cutout": "plain",
+      "photo_px": [
+        1613,
+        2016
+      ],
+      "mapping": "pieces",
+      "background_pockets": "0.10 % of the cut-out",
+      "distortion": {
+        "body": 0.38,
+        "sleeve_left": 0.64,
+        "sleeve_right": 0.51
+      },
+      "neckline": {
+        "method": "rib-curve-fit",
+        "score": 1.46
+      }
+    },
+    "back": {
+      "cutout": "plain",
+      "photo_px": [
+        896,
+        1119
+      ],
+      "mapping": "pieces",
+      "background_pockets": "0.03 % of the cut-out",
+      "distortion": {
+        "body": 0.27,
+        "sleeve_left": 0.6,
+        "sleeve_right": 0.5
+      }
+    }
+  },
+  "created": "2026-12-30 08:17:32",
+  "seconds": 4.1
+}

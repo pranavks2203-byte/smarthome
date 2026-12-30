@@ -1,0 +1,56 @@
+{
+  "id": "TS_002",
+  "name": "Brown oversized tee",
+  "category": "tshirt",
+  "template": "tshirt",
+  "size": "L",
+  "texture": "TS_002_albedo.png",
+  "thumbnail": "TS_002_thumb.png",
+  "colours": [
+    "#784d3f",
+    "#8a594b"
+  ],
+  "color": "Dark",
+  "material": "Cotton",
+  "washTemp": 40,
+  "source_photos": [
+    "TS_002_front.png",
+    "TS_002_back.png"
+  ],
+  "pipeline": {
+    "front": {
+      "cutout": "plain",
+      "photo_px": [
+        1500,
+        2165
+      ],
+      "mapping": "pieces",
+      "background_pockets": "0.00 % of the cut-out",
+      "distortion": {
+        "body": 0.49,
+        "sleeve_left": 0.43,
+        "sleeve_right": 0.46
+      },
+      "neckline": {
+        "method": "rib-curve-fit",
+        "score": 1.32
+      }
+    },
+    "back": {
+      "cutout": "plain",
+      "photo_px": [
+        1500,
+        2165
+      ],
+      "mapping": "pieces",
+      "background_pockets": "0.00 % of the cut-out",
+      "distortion": {
+        "body": 0.35,
+        "sleeve_left": 0.5,
+        "sleeve_right": 0.48
+      }
+    }
+  },
+  "created": "2026-12-30 08:17:18",
+  "seconds": 5.0
+}

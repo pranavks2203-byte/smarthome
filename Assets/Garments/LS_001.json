@@ -1,0 +1,56 @@
+{
+  "id": "LS_001",
+  "name": "Green long-sleeve tee",
+  "category": "tshirt",
+  "template": "longsleeve",
+  "size": "M",
+  "texture": "LS_001_albedo.png",
+  "thumbnail": "LS_001_thumb.png",
+  "colours": [
+    "#1f312d",
+    "#2f453f"
+  ],
+  "color": "Dark",
+  "material": "Cotton",
+  "washTemp": 30,
+  "source_photos": [
+    "LS_001_front.png",
+    "LS_001_back.png"
+  ],
+  "pipeline": {
+    "front": {
+      "cutout": "plain",
+      "photo_px": [
+        1464,
+        2048
+      ],
+      "mapping": "pieces",
+      "background_pockets": "0.01 % of the cut-out",
+      "distortion": {
+        "body": 0.34,
+        "sleeve_left": 1.63,
+        "sleeve_right": 1.53
+      },
+      "neckline": {
+        "method": "rib-curve-fit",
+        "score": 1.42
+      }
+    },
+    "back": {
+      "cutout": "plain",
+      "photo_px": [
+        846,
+        1184
+      ],
+      "mapping": "pieces",
+      "background_pockets": "0.00 % of the cut-out",
+      "distortion": {
+        "body": 0.23,
+        "sleeve_left": 1.46,
+        "sleeve_right": 1.55
+      }
+    }
+  },
+  "created": "2026-12-30 08:17:28",
+  "seconds": 4.1
+}

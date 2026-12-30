@@ -1,0 +1,40 @@
+{
+  "id": "SH_003",
+  "name": "Brown corduroy shorts",
+  "category": "shorts",
+  "template": "tpl4r",
+  "size": "M",
+  "texture": "SH_003_albedo.png",
+  "thumbnail": "SH_003_thumb.png",
+  "colours": [
+    "#5e514a",
+    "#796b64"
+  ],
+  "color": "Dark",
+  "material": "Corduroy",
+  "washTemp": 30,
+  "source_photos": [
+    "SH_003_front.png",
+    "SH_003_back.png"
+  ],
+  "pipeline": {
+    "front": {
+      "cutout": "plain",
+      "photo_px": [
+        1600,
+        2000
+      ],
+      "mapping": "bottoms"
+    },
+    "back": {
+      "cutout": "plain",
+      "photo_px": [
+        1600,
+        2000
+      ],
+      "mapping": "bottoms"
+    }
+  },
+  "created": "2026-12-27 23:44:58",
+  "seconds": 2.4
+}

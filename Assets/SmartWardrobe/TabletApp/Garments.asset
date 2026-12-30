@@ -1,0 +1,95 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 42dd4652549a90948a176946f223fc14, type: 3}
+  m_Name: Garments
+  m_EditorClassIdentifier: Assembly-CSharp::SmartWardrobe.GarmentCatalogue
+  items:
+  - id: LS_001
+    displayName: Green long-sleeve tee
+    kind: 1
+    albedo: {fileID: 2800000, guid: b58b1633cc68bc748acb5a14534919e9, type: 3}
+    color: Dark
+    material: Cotton
+    size: M
+    washTemp: 30
+  - id: LS_002
+    displayName: Black long-sleeve tee
+    kind: 1
+    albedo: {fileID: 2800000, guid: 1bb4dcfd620712d45b15ad71f6ab7579, type: 3}
+    color: Dark
+    material: Cotton
+    size: M
+    washTemp: 30
+  - id: LS_003
+    displayName: Black long-sleeve graphic tee
+    kind: 1
+    albedo: {fileID: 2800000, guid: b39719df0248fea4a9c08f4f4697a194, type: 3}
+    color: Dark
+    material: Cotton
+    size: M
+    washTemp: 30
+  - id: SH_001
+    displayName: Grey drawstring shorts
+    kind: 2
+    albedo: {fileID: 2800000, guid: d4839f211350b8940ab034b3da6748b5, type: 3}
+    color: Light
+    material: Polyester
+    size: M
+    washTemp: 30
+  - id: SH_002
+    displayName: Light denim shorts
+    kind: 2
+    albedo: {fileID: 2800000, guid: b2b3c6d058cdeca4395ed6e39f215d0f, type: 3}
+    color: Light
+    material: Denim
+    size: M
+    washTemp: 40
+  - id: SH_003
+    displayName: Brown corduroy shorts
+    kind: 2
+    albedo: {fileID: 2800000, guid: 53c34a1b295c0f3448a4df93485c69f5, type: 3}
+    color: Dark
+    material: Corduroy
+    size: M
+    washTemp: 30
+  - id: TS_001
+    displayName: Striped tee
+    kind: 0
+    albedo: {fileID: 2800000, guid: 7405cd0b06fc51d408a177ac4d10448f, type: 3}
+    color: Light
+    material: Cotton
+    size: M
+    washTemp: 40
+  - id: TS_002
+    displayName: Brown oversized tee
+    kind: 0
+    albedo: {fileID: 2800000, guid: 6f711e055ac779841a1419be1a583029, type: 3}
+    color: Dark
+    material: Cotton
+    size: L
+    washTemp: 40
+  - id: TS_003
+    displayName: Burgundy graphic tee
+    kind: 0
+    albedo: {fileID: 2800000, guid: 7b80846910285254783b924198ca79f7, type: 3}
+    color: Red
+    material: Cotton
+    size: M
+    washTemp: 30
+  - id: TS_004
+    displayName: Red T-shirt
+    kind: 0
+    albedo: {fileID: 2800000, guid: 6d4ff1f6fa40bfa48b1645e1aa1e8dd3, type: 3}
+    color: Dark
+    material: Cotton
+    size: M
+    washTemp: 40

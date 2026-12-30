@@ -1,0 +1,56 @@
+{
+  "id": "LS_003",
+  "name": "Black long-sleeve graphic tee",
+  "category": "tshirt",
+  "template": "longsleeve",
+  "size": "M",
+  "texture": "LS_003_albedo.png",
+  "thumbnail": "LS_003_thumb.png",
+  "colours": [
+    "#18171a",
+    "#232224"
+  ],
+  "color": "Dark",
+  "material": "Cotton",
+  "washTemp": 30,
+  "source_photos": [
+    "LS_003_front.png",
+    "LS_003_back.png"
+  ],
+  "pipeline": {
+    "front": {
+      "cutout": "plain",
+      "photo_px": [
+        1613,
+        2016
+      ],
+      "mapping": "pieces",
+      "background_pockets": "0.38 % of the cut-out",
+      "distortion": {
+        "body": 0.33,
+        "sleeve_left": 0.62,
+        "sleeve_right": 0.57
+      },
+      "neckline": {
+        "method": "rib-curve-fit",
+        "score": 1.37
+      }
+    },
+    "back": {
+      "cutout": "plain",
+      "photo_px": [
+        896,
+        1119
+      ],
+      "mapping": "pieces",
+      "background_pockets": "0.02 % of the cut-out",
+      "distortion": {
+        "body": 0.24,
+        "sleeve_left": 0.6,
+        "sleeve_right": 0.59
+      }
+    }
+  },
+  "created": "2026-12-30 08:17:36",
+  "seconds": 4.0
+}

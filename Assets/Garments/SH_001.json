@@ -1,0 +1,40 @@
+{
+  "id": "SH_001",
+  "name": "Grey drawstring shorts",
+  "category": "shorts",
+  "template": "tpl4r",
+  "size": "M",
+  "texture": "SH_001_albedo.png",
+  "thumbnail": "SH_001_thumb.png",
+  "colours": [
+    "#aca9a8",
+    "#908d8d"
+  ],
+  "color": "Light",
+  "material": "Polyester",
+  "washTemp": 30,
+  "source_photos": [
+    "SH_001_front.png",
+    "SH_001_back.png"
+  ],
+  "pipeline": {
+    "front": {
+      "cutout": "plain",
+      "photo_px": [
+        1400,
+        1750
+      ],
+      "mapping": "bottoms"
+    },
+    "back": {
+      "cutout": "plain",
+      "photo_px": [
+        800,
+        1000
+      ],
+      "mapping": "bottoms"
+    }
+  },
+  "created": "2026-12-27 23:44:53",
+  "seconds": 2.2
+}
